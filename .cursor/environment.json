@@ -1,0 +1,4 @@
+{
+  "name": "SkillPack",
+  "install": "npm ci && npm run build"
+}
