@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+coverage/
+
+# SkillPack local project state (created by `skillpack install`)
+skillpack_skills/
+skillpack-lock.json

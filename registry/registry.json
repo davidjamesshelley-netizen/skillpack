@@ -1,0 +1,87 @@
+{
+  "registry": "local",
+  "updated": "2026-01-01T00:00:00.000Z",
+  "skills": [
+    {
+      "name": "competitive-intel",
+      "version": "1.2.0",
+      "description": "Competitive intelligence gathering and analysis",
+      "author": "HALO AI",
+      "license": "MIT",
+      "main": "SKILL.md",
+      "dependencies": {
+        "web-search": "^2.0.0",
+        "data-analysis": "^1.5.0"
+      },
+      "compatibility": {
+        "openclaw": ">=2.0.0",
+        "claude-code": ">=1.8.0"
+      },
+      "tags": ["research", "competitors", "analysis", "business"],
+      "inputs": ["company_name", "product_category"],
+      "outputs": ["competitive_analysis", "feature_matrix", "swot_analysis"],
+      "downloads": 1834,
+      "rating": 4.7,
+      "content": "# competitive-intel\n\n## Overview\nGather and analyze competitive intelligence for a company or product category.\n\n## Usage\nProvide a company name and product category. The skill researches competitors,\nbuilds a feature matrix, and produces a SWOT analysis.\n\n## Inputs\n- company_name\n- product_category\n\n## Outputs\n- competitive_analysis\n- feature_matrix\n- swot_analysis\n"
+    },
+    {
+      "name": "web-search",
+      "version": "2.1.0",
+      "description": "Search the web and summarize results",
+      "author": "HALO AI",
+      "license": "MIT",
+      "main": "SKILL.md",
+      "tags": ["research", "search", "web"],
+      "inputs": ["query"],
+      "outputs": ["results", "summary"],
+      "downloads": 9021,
+      "rating": 4.9,
+      "content": "# web-search\n\n## Overview\nRun a web search for a query and return ranked results with a summary.\n\n## Inputs\n- query\n\n## Outputs\n- results\n- summary\n"
+    },
+    {
+      "name": "data-analysis",
+      "version": "1.5.2",
+      "description": "Analyze structured data and surface insights",
+      "author": "HALO AI",
+      "license": "MIT",
+      "main": "SKILL.md",
+      "tags": ["analysis", "data", "statistics"],
+      "inputs": ["dataset"],
+      "outputs": ["insights", "charts"],
+      "downloads": 4210,
+      "rating": 4.5,
+      "content": "# data-analysis\n\n## Overview\nAnalyze a structured dataset, compute summary statistics, and surface insights.\n\n## Inputs\n- dataset\n\n## Outputs\n- insights\n- charts\n"
+    },
+    {
+      "name": "launch-strategy",
+      "version": "0.9.0",
+      "description": "Draft a go-to-market launch strategy",
+      "author": "HALO AI",
+      "license": "MIT",
+      "main": "SKILL.md",
+      "dependencies": {
+        "competitive-intel": "^1.0.0"
+      },
+      "tags": ["business", "marketing", "strategy", "launch"],
+      "inputs": ["product_name", "target_market"],
+      "outputs": ["launch_plan", "timeline"],
+      "downloads": 763,
+      "rating": 4.3,
+      "content": "# launch-strategy\n\n## Overview\nDraft a go-to-market launch strategy including a plan and timeline.\n\n## Inputs\n- product_name\n- target_market\n\n## Outputs\n- launch_plan\n- timeline\n"
+    },
+    {
+      "name": "social-content",
+      "version": "1.0.1",
+      "description": "Generate social media content from a brief",
+      "author": "HALO AI",
+      "license": "MIT",
+      "main": "SKILL.md",
+      "tags": ["marketing", "social", "content", "writing"],
+      "inputs": ["brief", "platform"],
+      "outputs": ["posts"],
+      "downloads": 2588,
+      "rating": 4.4,
+      "content": "# social-content\n\n## Overview\nGenerate platform-specific social media posts from a content brief.\n\n## Inputs\n- brief\n- platform\n\n## Outputs\n- posts\n"
+    }
+  ]
+}
